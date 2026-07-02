@@ -1,0 +1,13 @@
+import React from 'react'
+
+export default function Footer() {
+  return (
+    <div>
+        <footer className="footer sm:footer-horizontal footer-center bg-base-300 text-base-content p-4">
+  <aside>
+    <p>Copyright © {new Date().getFullYear()} Developed by <a  target='blank' href="https://rjrayat.vercel.app">Rj Rayat</a> | Twoinsoft Instructor of MERN & Python</p>
+  </aside>
+</footer>
+    </div>
+  )
+}
